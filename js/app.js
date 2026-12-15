@@ -96,7 +96,7 @@
     document.getElementById("catalog-refresh").disabled = true;
     document.getElementById("load-more").disabled = true;
     var source = currentSource();
-    var params = { ac: "videolist", pg: state.page };
+    var params = { ac: "list", pg: state.page };
     if (state.typeId) params.t = state.typeId;
     if (state.keyword) params.wd = state.keyword;
     showStatus("正在从「" + source.name + "」读取影片目录…");
